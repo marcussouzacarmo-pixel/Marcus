@@ -1,27 +1,29 @@
 {
   "data": "2026-12-16",
-  "inicio": "2026-12-16T00:57:58.978702-03:00",
+  "inicio": "2026-12-16T16:09:56.837501-03:00",
   "lojas": [
     {
       "loja_id": "novomundo",
       "plataforma": "wake",
       "status": "ok",
-      "itens": 97,
+      "itens": 96,
       "avisos": [
         "/moveis/quarto/colchoes-e-box/base-cama-box-solteiro: nenhum produto lido (layout mudou?)",
         "/moveis/quarto/colchoes-e-box/colchao-espuma: nenhum produto lido (layout mudou?)",
         "/moveis/cozinha/kit-cozinha: nenhum produto lido (layout mudou?)"
       ],
-      "segundos": 45.3
+      "segundos": 45.4
     },
     {
       "loja_id": "mobly",
       "plataforma": "mobly",
       "status": "ok",
-      "itens": 1048,
-      "avisos": [],
-      "segundos": 50.9
+      "itens": 951,
+      "avisos": [
+        "/moveis/escrivaninhas página 1: <urlopen error [Errno 104] Connection reset by peer>"
+      ],
+      "segundos": 56.9
     }
   ],
-  "fim": "2026-12-16T00:59:35.380286-03:00"
+  "fim": "2026-12-16T16:11:39.285846-03:00"
 }
