@@ -1,0 +1,27 @@
+{
+  "data": "2026-12-17",
+  "inicio": "2026-12-17T12:24:42.422209-03:00",
+  "lojas": [
+    {
+      "loja_id": "novomundo",
+      "plataforma": "wake",
+      "status": "ok",
+      "itens": 98,
+      "avisos": [
+        "/moveis/quarto/colchoes-e-box/base-cama-box-solteiro: nenhum produto lido (layout mudou?)",
+        "/moveis/quarto/colchoes-e-box/colchao-espuma: nenhum produto lido (layout mudou?)",
+        "/moveis/cozinha/kit-cozinha: nenhum produto lido (layout mudou?)"
+      ],
+      "segundos": 40.7
+    },
+    {
+      "loja_id": "mobly",
+      "plataforma": "mobly",
+      "status": "ok",
+      "itens": 1049,
+      "avisos": [],
+      "segundos": 53.8
+    }
+  ],
+  "fim": "2026-12-17T12:26:17.102155-03:00"
+}
